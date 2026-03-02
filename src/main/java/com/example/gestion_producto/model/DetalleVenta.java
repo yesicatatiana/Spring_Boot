@@ -1,8 +1,7 @@
-package com.example.gestion_producto.dto.model;
+package com.example.gestion_producto.model;
 
 import jakarta.persistence.*;
 import lombok.*;
-import java.math.BigDecimal;
 
 @Entity
 @Table(name = "detalle_venta")
@@ -14,11 +13,8 @@ public class DetalleVenta {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
+    @Column(nullable = false)
     private Integer cantidad;
-
-    private BigDecimal precioUnitario;
-
-    private BigDecimal subtotal;
 
     @ManyToOne
     @JoinColumn(name = "producto_id", nullable = false)

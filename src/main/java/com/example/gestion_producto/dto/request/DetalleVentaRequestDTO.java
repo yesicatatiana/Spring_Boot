@@ -4,10 +4,12 @@ import jakarta.validation.constraints.*;
 
 public record DetalleVentaRequestDTO(
 
-        @NotNull
         Long productoId,
-
-        @NotNull
-        @Positive
+        Long ventaId,
         Integer cantidad
+
 ) {}
+
+
+
+

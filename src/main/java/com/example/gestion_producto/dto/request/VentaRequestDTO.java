@@ -1,11 +1,12 @@
 package com.example.gestion_producto.dto.request;
 
+import java.math.BigDecimal;
+import java.time.LocalDateTime;
 
-import jakarta.validation.constraints.NotEmpty;
-import java.util.List;
+public class VentaRequestDTO {
 
-public record VentaRequestDTO(
+     LocalDateTime fecha;
+     BigDecimal total;
+}
 
-        @NotEmpty
-        List<DetalleVentaRequestDTO> detalles
-) {}
+
